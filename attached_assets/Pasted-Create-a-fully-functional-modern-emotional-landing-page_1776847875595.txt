@@ -1,0 +1,132 @@
+Create a fully functional, modern emotional landing page called "For Astra" using HTML, CSS, and JavaScript (no frameworks).
+
+Goal:
+A calm, comforting digital space for someone going through illness. The experience should feel personal, gentle, and emotionally supportive — not flashy or overly romantic.
+
+Design Style:
+
+* Dark theme (black / charcoal background)
+* Soft glowing accents (muted pink or deep red)
+* Smooth fade-in animations
+* Minimalist layout with generous spacing
+* Glassmorphism cards (blur + transparency)
+* Elegant typography (serif for emotional text, sans-serif for UI)
+
+Navbar:
+
+* Left: heart icon + "For Astra"
+* Right: Home, Message, Poem, Gallery
+* Sticky with subtle blur background
+
+Hero Section (Home):
+
+* Centered main text (fade-in):
+  "This space is yours. Just breathe."
+* Subtext:
+  "Take things one moment at a time."
+* Soft animated gradient background
+* Subtle floating particles
+
+Time Counter Section:
+
+* Title: "Since March 2025"
+* Subtitle: "Every moment since then…"
+* 4 glowing cards:
+
+  * Days
+  * Hours
+  * Minutes
+  * Seconds
+* Add caption under counter:
+  "…and still counting"
+* Counter updates in real time using JavaScript
+
+IMPORTANT:
+
+* Set start date to March 1, 2025:
+  const startDate = new Date("2025-03-01T00:00:00");
+
+Message Section:
+
+* Centered glass-style card
+* Display one message at a time
+* Button: "♡ Click for another ♡"
+* Smooth fade transition between messages
+
+Use these messages:
+[
+"You don’t have to be strong all the time.",
+"Take your time — healing isn’t a race.",
+"You’re allowed to rest.",
+"Even quiet days matter.",
+"I’m here, no pressure, no expectations.",
+"You’re doing better than you think.",
+"Since March 2025, you’ve been a quiet light in ways you may not even realize."
+]
+
+Poem Section:
+
+* Centered card with soft glow
+* Text appears gradually (line-by-line fade-in)
+
+Poem:
+"There are days the world feels heavier on you,
+like the sky forgot how to stay light.
+
+And I see it — even in your silence,
+even in the spaces between your words.
+
+If I could, I’d take a piece of that weight,
+just enough to let you breathe easier,
+just enough to remind you
+you were never meant to carry it alone.
+
+So for now,
+you don’t have to be strong for anyone.
+
+Just rest.
+
+And if the days feel long,
+just remember this —
+
+I’m still here.
+
+And somewhere between March 2025 and now,
+you became someone I quietly care about more than words can explain."
+
+Gallery Section:
+
+* Responsive grid layout
+* Placeholder images
+* Hover effect: slight zoom + soft glow
+* Smooth transitions
+
+Footer:
+
+* Centered text:
+  "You’re not alone."
+* Soft fade-in
+
+Animations:
+
+* Smooth scrolling
+* Fade-in on scroll
+* Gentle hover effects
+* No fast or distracting motion
+
+Technical Requirements:
+
+* Clean, well-structured HTML, CSS, JS
+* Separate files (index.html, style.css, script.js)
+* Fully responsive design
+
+Extra:
+
+* Add subtle animated background (slow gradient or particles)
+* Ensure performance is smooth
+
+Important:
+
+* Keep everything minimal and meaningful
+* Focus on emotional comfort, not complexity
+* Avoid clutter — every element should feel intentional
