@@ -1,4 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import gallery1 from "@assets/IMG_20260422_105739_013_1776848292554.jpg";
+import gallery2 from "@assets/IMG_20260422_105741_398_1776848292556.jpg";
+import gallery3 from "@assets/IMG_20260422_105744_213_1776848292556.jpg";
+import gallery4 from "@assets/IMG_20260422_105747_011_1776848292559.jpg";
+import gallery5 from "@assets/IMG_20260422_105750_604_1776848292559.jpg";
+import gallery6 from "@assets/IMG_20260422_105753_652_1776848292560.jpg";
+import gallery7 from "@assets/IMG_20260422_105756_283_1776848292560.jpg";
+import gallery8 from "@assets/IMG_20260422_105758_603_1776848292561.jpg";
 
 const START_DATE = new Date("2025-03-01T00:00:00");
 
@@ -379,36 +387,14 @@ function PoemSection() {
 }
 
 const GALLERY_ITEMS = [
-  {
-    title: "Quiet morning",
-    caption: "soft light, slow breath",
-    gradient: "linear-gradient(135deg, #2a1018 0%, #4a1a30 50%, #1a0810 100%)",
-  },
-  {
-    title: "Still water",
-    caption: "rest is also doing",
-    gradient: "linear-gradient(135deg, #1a1525 0%, #3a1f3a 50%, #100818 100%)",
-  },
-  {
-    title: "Soft glow",
-    caption: "you are seen, gently",
-    gradient: "linear-gradient(135deg, #2d0f1a 0%, #5a1a35 50%, #200810 100%)",
-  },
-  {
-    title: "Open sky",
-    caption: "room to just be",
-    gradient: "linear-gradient(135deg, #181020 0%, #2e1f3e 50%, #0d0815 100%)",
-  },
-  {
-    title: "Warm hands",
-    caption: "you're not alone",
-    gradient: "linear-gradient(135deg, #2a121f 0%, #4d1f38 50%, #18080f 100%)",
-  },
-  {
-    title: "Late stars",
-    caption: "tomorrow comes softly",
-    gradient: "linear-gradient(135deg, #0f0a1a 0%, #221a3a 50%, #08060f 100%)",
-  },
+  { src: gallery1, title: "Quiet mirror", caption: "still here, still you" },
+  { src: gallery2, title: "Soft butterflies", caption: "gentle days" },
+  { src: gallery3, title: "Under the brim", caption: "a small disguise" },
+  { src: gallery4, title: "Crooked smile", caption: "light through the lens" },
+  { src: gallery5, title: "Blue wing", caption: "a quiet kind of pretty" },
+  { src: gallery6, title: "Window light", caption: "looking out, breathing in" },
+  { src: gallery7, title: "Warm tone", caption: "softness in the small things" },
+  { src: gallery8, title: "Little hearts", caption: "you, glowing quietly" },
 ];
 
 function GallerySection() {
@@ -434,14 +420,13 @@ function GallerySection() {
               key={i}
               className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/5 transition duration-700 hover:border-[#ff95ae]/30 hover:shadow-[0_0_60px_-10px_rgba(255,130,160,0.4)]"
             >
-              <div
-                className="absolute inset-0 transition-transform duration-[1200ms] ease-out group-hover:scale-110"
-                style={{ background: item.gradient }}
+              <img
+                src={item.src}
+                alt={item.title}
+                loading="lazy"
+                className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-110"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
-              <div className="absolute inset-0 flex items-center justify-center opacity-30 transition-opacity duration-700 group-hover:opacity-60">
-                <HeartIcon className="h-16 w-16 text-[#ff95ae]" />
-              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6 transition-transform duration-500 group-hover:-translate-y-1">
                 <p className="font-serif text-xl text-white">{item.title}</p>
                 <p className="mt-1 text-xs italic text-white/60">
